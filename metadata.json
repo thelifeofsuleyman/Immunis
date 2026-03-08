@@ -1,0 +1,5 @@
+{
+  "name": "Project Immunis: Phishing Simulator",
+  "description": "An authorized phishing awareness simulator for UFAZ students to learn about security threats through a controlled exercise.",
+  "requestFramePermissions": []
+}
